@@ -9,6 +9,8 @@ import smokyJollofImg from "../src/assets/image/menu/Smoky-Party-Jollof.jpeg";
 import jollofChickenTrayImg from "../src/assets/image/menu/Jollof-Grilled-Chicken-Tray.jpeg";
 import nativeRiceGoatImg from "../src/assets/image/menu/Native-Rice-Stewed-Goat-Meat.jpeg";
 import efoRiroImg from "../src/assets/image/menu/Efo-Riro-Swallow.jpeg";
+import OkoroImg from "../src/assets/image/menu/swallow-okoro.jpeg";
+import catfishPepperSoupImg from "../src/assets/image/menu/cat-fish-perpper-soup.jpeg";
 
 import wholeGrilledChickenImg from "../src/assets/image/menu/Whole-Grilled-Chicken.jpeg";
 import suyaSkewersImg from "../src/assets/image/menu/Suya-Beef-Skewers.jpeg";
@@ -66,16 +68,18 @@ const MENU: MenuItem[] = [
   { id: 2, name: "Jollof + Grilled Chicken Tray", cat: "Rice & Swallow", price: 5500, tag: "Best Seller", desc: "Full tray jollof topped with two pieces of charcoal-grilled chicken.", image: jollofChickenTrayImg },
   { id: 3, name: "Native Rice & Stewed Goat Meat", cat: "Rice & Swallow", price: 4500, tag: null, desc: "Palm-oil native rice, slow-stewed goat meat, ata-rodo pepper sauce.", image: nativeRiceGoatImg },
   { id: 4, name: "Efo Riro + Swallow", cat: "Rice & Swallow", price: 4000, tag: null, desc: "Vegetable stew with assorted meat and fish, served with your pick of swallow.", image: efoRiroImg },
-  { id: 5, name: "Grilled Chicken Wings", cat: "Grills", price: 2000, priceMax: 7000, tag: "Best Seller", desc: "Marinated overnight, charcoal-grilled to order, pepper sauce on the side.", image: wholeGrilledChickenImg },
-  { id: 6, name: "Suya Beef Skewers (10pcs)", cat: "Grills", price: 4000, tag: null, desc: "Hand-cut beef, yaji spice, grilled and dusted fresh.", image: suyaSkewersImg },
-  { id: 7, name: "Grilled Turkey Wings", cat: "Grills", price: 5000, tag: null, desc: "Smoky turkey wings, basted in pepper-chilli glaze.", image: grilledTurkeyWingsImg },
-  { id: 8, name: "Asun (Spiced Goat Meat)", cat: "Grills", price: 5500, tag: "Spicy", desc: "Diced goat meat, charred and tossed in onions and scotch bonnet.", image: asunImg },
-  { id: 9, name: "Classic Chicken Shawarma", cat: "Shawarma", price: 2500, tag: "Best Seller", desc: "Grilled chicken, fresh slaw, garlic sauce, wrapped hot and tight.", image: chickenShawarmaImg },
-  { id: 10, name: "Beef Shawarma Supreme", cat: "Shawarma", price: 2500, tag: null, desc: "Loaded beef shawarma with extra cheese and chilli sauce.", image: beefShawarmaImg },
+  { id: 5, name: "Okoro + Swallow", cat: "Rice & Swallow", price: 4000, tag: null, desc: "Okoro stew with fish, served with your pick of swallow.", image: OkoroImg },
+  { id: 6, name: "Catfish Pepper Soup", cat: "Rice & Swallow", price: 4500, tag: "Spicy", desc: "Fresh catfish simmered in a hot, aromatic pepper soup spice blend.", image: catfishPepperSoupImg },
+  { id: 7, name: "Grilled Chicken Wings", cat: "Grills", price: 2000, priceMax: 7000, tag: "Best Seller", desc: "Marinated overnight, charcoal-grilled to order, pepper sauce on the side.", image: wholeGrilledChickenImg },
+  { id: 8, name: "Suya Beef Skewers (10pcs)", cat: "Grills", price: 4000, tag: null, desc: "Hand-cut beef, yaji spice, grilled and dusted fresh.", image: suyaSkewersImg },
+  { id: 9, name: "Grilled Turkey Wings", cat: "Grills", price: 5000, tag: null, desc: "Smoky turkey wings, basted in pepper-chilli glaze.", image: grilledTurkeyWingsImg },
+  { id: 10, name: "Asun (Spiced Goat Meat)", cat: "Grills", price: 5500, tag: "Spicy", desc: "Diced goat meat, charred and tossed in onions and scotch bonnet.", image: asunImg },
+  { id: 11, name: "Classic Chicken Shawarma", cat: "Shawarma", price: 2500, tag: "Best Seller", desc: "Grilled chicken, fresh slaw, garlic sauce, wrapped hot and tight.", image: chickenShawarmaImg },
+  { id: 12, name: "Beef Shawarma Supreme", cat: "Shawarma", price: 2500, tag: null, desc: "Loaded beef shawarma with extra cheese and chilli sauce.", image: beefShawarmaImg },
 
-  { id: 12, name: "Chapman", cat: "Drinks", price: 1500, tag: null, desc: "House-mixed Chapman, chilled and garnished with fresh cucumber.", image: chapmanImg },
-  { id: 13, name: "Zobo (Hibiscus Drink)", cat: "Drinks", price: 1000, tag: null, desc: "Spiced zobo, served ice cold, ginger and pineapple notes.", image: zoboImg },
-  { id: 14, name: "Chilled Soft Drink", cat: "Drinks", price: 500, tag: null, desc: "Bottled soft drink, served well chilled.", image: softDrinkImg },
+  { id: 13, name: "Chapman", cat: "Drinks", price: 1500, tag: null, desc: "House-mixed Chapman, chilled and garnished with fresh cucumber.", image: chapmanImg },
+  { id: 14, name: "Zobo (Hibiscus Drink)", cat: "Drinks", price: 1000, tag: null, desc: "Spiced zobo, served ice cold, ginger and pineapple notes.", image: zoboImg },
+  { id: 15, name: "Chilled Soft Drink", cat: "Drinks", price: 500, tag: null, desc: "Bottled soft drink, served well chilled.", image: softDrinkImg },
 ];
 
 const CATERING_PACKAGES: CateringPackage[] = [
@@ -84,7 +88,7 @@ const CATERING_PACKAGES: CateringPackage[] = [
   { id: "large", name: "Large Event", range: "150+ guests", desc: "Corporate functions, large weddings, festivals.", icon: "🎉" },
 ];
 
-const WHATSAPP_NUMBER = "2347947689712";
+const WHATSAPP_NUMBER = "+2347047689712";
 
 const formatNaira = (n: number): string => `₦${n.toLocaleString("en-NG")}`;
 
@@ -274,11 +278,11 @@ function App() {
                       {item.tag}
                     </span>
                   )}
-                  <div className="h-44 sm:h-48 bg-[#FFF1DC] overflow-hidden">
+                  <div className="h-44 sm:h-48 bg-[#FFF1DC] overflow-hidden flex items-center justify-center p-2">
                     <img
                       src={item.image}
                       alt={item.name}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      className="max-w-full max-h-full w-auto h-auto object-contain group-hover:scale-105 transition-transform duration-300"
                     />
                   </div>
                   <div className="p-4 sm:p-5">
